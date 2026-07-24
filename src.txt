@@ -3,3 +3,4 @@ This is the line 3 i am adding from main feature1 branch
 I am adding line 4 from feature1
 I am adding line 5 from feature1
 I am adding line 6 from feature1
+line new1 from main
