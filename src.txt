@@ -5,3 +5,4 @@ I am adding line 5 from feature1
 I am adding line 6 from feature1
 line 1 from F3
 line 2 from F3
+line 3 from F3
